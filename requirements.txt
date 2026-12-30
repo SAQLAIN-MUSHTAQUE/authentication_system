@@ -1,0 +1,11 @@
+fastapi>=0.170,<1
+uvicorn>=0.58,<1
+pydantic[email]>=2.14,<3
+pydantic-settings>=2.16,<3
+pymongo>=4.20,<5
+redis>=8.2,<9
+PyJWT>=2.15,<3
+cryptography>=51,<52
+phonenumbers>=9,<10
+httpx>=0.29,<1
+loguru>=0.8,<1
